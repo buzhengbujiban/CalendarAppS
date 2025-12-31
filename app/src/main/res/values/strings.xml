@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CalendarAppS</string>
+    <string name="add_event">添加日程</string>
+    <string name="event_title">日程标题</string>
+    <string name="event_date">日期</string>
+    <string name="event_time">时间</string>
+    <string name="event_reminder">提醒时间（分钟前）</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="view_month">月视图</string>
+    <string name="view_week">周视图</string>
+    <string name="view_day">日视图</string>
+    <string name="no_events">暂无日程</string>
+</resources>
